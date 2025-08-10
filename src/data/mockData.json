@@ -1,0 +1,116 @@
+{
+  "govPolicies": [
+    {
+      "id": "gdpr",
+      "name": "GDPR Compliance",
+      "description": "General Data Protection Regulation"
+    },
+    {
+      "id": "hipaa",
+      "name": "HIPAA Compliance",
+      "description": "Health Insurance Portability and Accountability Act"
+    },
+    {
+      "id": "pci-dss",
+      "name": "PCI DSS",
+      "description": "Payment Card Industry Data Security Standard"
+    },
+    {
+      "id": "sox",
+      "name": "SOX Compliance",
+      "description": "Sarbanes-Oxley Act"
+    }
+  ],
+  "testSuites": [
+    {
+      "id": "authentication",
+      "name": "Authentication Security Test",
+      "description": "Comprehensive authentication testing suite"
+    },
+    {
+      "id": "data-protection",
+      "name": "Data Protection Test",
+      "description": "Data encryption and privacy testing suite"
+    },
+    {
+      "id": "access-control",
+      "name": "Access Control Test",
+      "description": "User access and permission testing suite"
+    },
+    {
+      "id": "network-security",
+      "name": "Network Security Test",
+      "description": "Network infrastructure security testing"
+    }
+  ],
+  "testCases": {
+    "authentication": [
+      {
+        "id": 1,
+        "title": "Multi-Factor Authentication Test",
+        "description": "Comprehensive testing of login systems, password policies, and multi-factor authentication mechanisms"
+      },
+      {
+        "id": 2,
+        "title": "Session Management Test",
+        "description": "Validation of session timeout, token management, and secure session handling"
+      },
+      {
+        "id": 3,
+        "title": "Password Security Test",
+        "description": "Testing password complexity requirements, storage encryption, and reset mechanisms"
+      }
+    ],
+    "data-protection": [
+      {
+        "id": 4,
+        "title": "Data Encryption Test",
+        "description": "Validation of data encryption at rest and in transit using industry standards"
+      },
+      {
+        "id": 5,
+        "title": "Data Privacy Test",
+        "description": "Comprehensive testing of data collection, processing, and storage privacy controls"
+      },
+      {
+        "id": 6,
+        "title": "Data Backup Security Test",
+        "description": "Testing backup data encryption, access controls, and recovery procedures"
+      }
+    ],
+    "access-control": [
+      {
+        "id": 7,
+        "title": "Role-Based Access Control Test",
+        "description": "Validation of user roles, permissions, and privilege escalation prevention"
+      },
+      {
+        "id": 8,
+        "title": "API Access Control Test",
+        "description": "Testing API authentication, authorization, and rate limiting mechanisms"
+      },
+      {
+        "id": 9,
+        "title": "Administrative Access Test",
+        "description": "Comprehensive testing of admin panel security and privileged user controls"
+      }
+    ],
+    "network-security": [
+      {
+        "id": 10,
+        "title": "Firewall Configuration Test",
+        "description": "Validation of firewall rules, port security, and network segmentation"
+      },
+      {
+        "id": 11,
+        "title": "SSL/TLS Security Test",
+        "description": "Testing certificate validity, encryption protocols, and secure communication"
+      },
+      {
+        "id": 12,
+        "title": "Network Intrusion Test",
+        "description": "Penetration testing for network vulnerabilities and intrusion detection"
+      }
+    ]
+  }
+}
